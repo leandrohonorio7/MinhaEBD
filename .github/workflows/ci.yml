@@ -21,5 +21,3 @@ jobs:
           test ! -f package.json
           test ! -f *.slnx
           test ! -f docker-compose.prod.yml
-          test ! -d src/EBDConecta.Api
-          test ! -d src/EBDConecta.Pwa
