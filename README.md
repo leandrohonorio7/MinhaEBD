@@ -1,8 +1,13 @@
-# Novo projeto EBD Conecta
+# Projeto MinhaEBD
 
 Repositório preparado para o novo desenvolvimento.
 
 O frontend, backend, banco e infraestrutura da versão anterior não fazem parte deste projeto.
+
+## Endereço planejado
+
+- Base no VPS: `https://app.leoapp.cloud/minhaebd/`
+- Repositório: `https://github.com/leandrohonorio7/MinhaEBD`
 
 ## Desenvolvimento
 

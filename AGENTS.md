@@ -1,5 +1,8 @@
 # Diretrizes do novo projeto
 
+- Nome oficial do projeto: MinhaEBD.
+- Base pública planejada: `/minhaebd/`.
+
 - Não reutilizar código legado sem revisão arquitetural.
 - Adicionar funcionalidades somente com testes relevantes.
 - Não versionar secrets, dados pessoais ou bancos locais.

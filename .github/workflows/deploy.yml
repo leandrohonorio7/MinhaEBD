@@ -17,3 +17,4 @@ jobs:
         shell: bash
         run: |
           echo "Deploy desativado até a configuração do novo ambiente."
+          echo "Base pública planejada: https://app.leoapp.cloud/minhaebd/"
