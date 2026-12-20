@@ -1,0 +1,19 @@
+name: Deploy manual futuro
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  deploy-placeholder:
+    runs-on: ubuntu-latest
+    environment: new-production
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Require explicit new environment configuration
+        shell: bash
+        run: |
+          echo "Deploy desativado até a configuração do novo ambiente."

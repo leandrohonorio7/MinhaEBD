@@ -1,0 +1,25 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Verify clean repository layout
+        shell: bash
+        run: |
+          test ! -d src || find src -mindepth 1 -maxdepth 1 -print -quit | grep -q '^$'
+          test ! -f package.json
+          test ! -f *.slnx
+          test ! -f docker-compose.prod.yml
+          test ! -d src/EBDConecta.Api
+          test ! -d src/EBDConecta.Pwa
